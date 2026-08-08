@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="정준철 — 안정성과 자동화를 설계하는 인프라 엔지니어" />
+  <title>정준철 | 인프라 엔지니어</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="logo" href="#top" aria-label="정준철 홈">
+        <span class="logo__mark">JC</span>
+        <span class="logo__name">정준철</span>
+      </a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="메뉴 열기"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+        <ul class="site-nav__list">
+          <li><a href="#about">소개</a></li>
+          <li><a href="#career">경력</a></li>
+          <li><a href="#skills">기술</a></li>
+          <li><a href="#values">일하는 방식</a></li>
+          <li><a href="#projects">프로젝트</a></li>
+          <li><a href="#contact">연락</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <p class="hero__watermark" aria-hidden="true">Infra&nbsp;Engineer</p>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">
+          <span class="hero__eyebrow-line"></span>
+          Cloud · OpenStack · Automation
+        </p>
+        <h1 id="hero-name" class="hero__name">
+          <span class="hero__name-line"><span>정준철</span></span>
+        </h1>
+        <p class="hero__headline">
+          <span class="hero__headline-line"><span>안정성과 자동화를</span></span>
+          <span class="hero__headline-line"><span>설계하는 인프라 엔지니어</span></span>
+        </p>
+        <p class="hero__lead">
+          OpenStack 운영 자동화와 엔터프라이즈 기술지원, 대규모 VDI 경험을 바탕으로
+          운영 안정성과 자동화 효율을 함께 다룹니다.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#about">
+            <span>소개 보기</span>
+            <svg class="btn__arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--text" href="#projects">프로젝트 살펴보기</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#about" aria-label="아래로 스크롤">
+        <span class="hero__scroll-label">Scroll</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="section about reveal" id="about" aria-labelledby="about-title">
+      <div class="section__inner">
+        <header class="section__head">
+          <span class="section__index">01</span>
+          <div>
+            <p class="section__label">About</p>
+            <h2 id="about-title" class="section__title">나는 어떤 사람인가</h2>
+          </div>
+        </header>
+
+        <div class="about__grid">
+          <figure class="about__photo">
+            <span class="about__photo-frame" aria-hidden="true"></span>
+            <img
+              src="assets/profile.jpeg"
+              alt="정준철 프로필 사진"
+              width="400"
+              height="500"
+            />
+          </figure>
+          <div class="about__body">
+            <p class="about__pull">
+              반복되는 문제를 <em>자동화</em>로 줄이고,<br />
+              업무 리소스를 효율화하는 엔지니어.
+            </p>
+            <p class="about__text">
+              오케스트로에서 Cloud Architect Engineer로 OpenStack 운영 자동화와
+              금융·공공 고객 2선 기술지원을 담당하고 있습니다. 이전에는 에스엔시스에서
+              23,000 VM 규모 VDI·멀티 하이퍼바이저 인프라를 운영하며, 반복되는 운영
+              문제를 도구와 런북으로 표준화하는 일에 집중해 왔습니다.
+            </p>
+            <p class="about__text">
+              데이터와 로그를 근거로 근본 원인을 찾고, 같은 장애가 다시 오지 않도록
+              시스템으로 남기는 방식을 선호합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section career reveal" id="career" aria-labelledby="career-title">
+      <div class="section__inner">
+        <header class="section__head">
+          <span class="section__index">02</span>
+          <div>
+            <p class="section__label">Career</p>
+            <h2 id="career-title" class="section__title">경력</h2>
+          </div>
+        </header>
+
+        <div class="meta-stack">
+          <div class="meta-block reveal-child">
+            <h3 class="meta-block__title">학력 사항</h3>
+            <ul class="meta-block__list">
+              <li>
+                <span class="meta-block__name">호서대학교 졸업</span>
+                <span class="meta-block__meta">2014.03 — 2020.02 · 학점 3.58/4.5</span>
+              </li>
+              <li>
+                <span class="meta-block__name">동광고등학교 졸업</span>
+                <span class="meta-block__meta">2011.03 — 2014.02</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="meta-block reveal-child">
+            <h3 class="meta-block__title">교육 사항</h3>
+            <ul class="meta-block__list meta-block__list--single">
+              <li>
+                <span class="meta-block__name">KH정보교육원</span>
+                <span class="meta-block__detail">클라우드 기반 가상화 시스템 운영 관리자 양성과정 수료</span>
+                <span class="meta-block__meta">2021.05 — 2021.11</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="meta-block reveal-child">
+            <h3 class="meta-block__title">병역 사항</h3>
+            <ul class="meta-block__list meta-block__list--single">
+              <li>
+                <span class="meta-block__name">육군 병장 만기 전역</span>
+                <span class="meta-block__meta">2015.01.20 — 2016.10.19</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="meta-block reveal-child">
+            <h3 class="meta-block__title">자격 사항</h3>
+            <ul class="meta-block__list">
+              <li>
+                <span class="meta-block__name">정보처리기사</span>
+                <span class="meta-block__meta">2024.12 · 한국산업인력공단</span>
+              </li>
+              <li>
+                <span class="meta-block__name">SQLD</span>
+                <span class="meta-block__meta">2024.06 · 한국데이터산업진흥원</span>
+              </li>
+              <li>
+                <span class="meta-block__name">사회조사분석사 2급</span>
+                <span class="meta-block__meta">2020.06 · 한국산업인력공단</span>
+              </li>
+              <li>
+                <span class="meta-block__name">컴퓨터활용능력 1급</span>
+                <span class="meta-block__meta">2020.05 · 대한상공회의소</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal-child">
+            <div class="timeline__meta">
+              <time datetime="2025-05">2025.05 — 현재</time>
+              <span class="timeline__role">Cloud Architect Engineer (OpenStack)</span>
+            </div>
+            <h3 class="timeline__company">오케스트로 <span class="timeline__en">Okestro</span></h3>
+            <ul class="timeline__points">
+              <li>OpenStack 운영 점검 자동화 도구 설계·구현</li>
+              <li>서비스·클러스터·호스트 점검 및 Post-Reboot 복구 런북 구축</li>
+              <li>금융·공공 고객사 2선 기술지원 및 장애 원인 분석</li>
+              <li>OpenTofu·Ansible 기반 OpenStack/vSphere 리소스 표준화</li>
+            </ul>
+          </li>
+          <li class="timeline__item reveal-child">
+            <div class="timeline__meta">
+              <time datetime="2022-02">2022.02 — 2025.05</time>
+              <span class="timeline__role">VDI 인프라 TA</span>
+            </div>
+            <h3 class="timeline__company">에스엔시스 <span class="timeline__en">Snsys</span></h3>
+            <ul class="timeline__points">
+              <li>23,000 VM 규모 VDI 및 멀티 하이퍼바이저 인프라 운영</li>
+              <li>PowerShell·Windows Forms 기반 운영 자동화 도구 개발</li>
+              <li>Windows Update·보안 솔루션 운영 최적화</li>
+              <li>고객사 VDI 리뉴얼 및 인프라 구축 지원</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section skills reveal" id="skills" aria-labelledby="skills-title">
+      <div class="section__inner">
+        <header class="section__head">
+          <span class="section__index">03</span>
+          <div>
+            <p class="section__label">Skills</p>
+            <h2 id="skills-title" class="section__title">기술 스택</h2>
+          </div>
+        </header>
+
+        <div class="skills__groups">
+          <div class="skills__group reveal-child">
+            <h3><span class="skills__num">A</span>Cloud / OpenStack</h3>
+            <ul class="tag-list">
+              <li>Keystone</li>
+              <li>Nova</li>
+              <li>Neutron</li>
+              <li>Glance</li>
+              <li>Cinder</li>
+              <li>Manila</li>
+              <li>Heat</li>
+              <li>Octavia</li>
+              <li>Barbican</li>
+              <li>Horizon</li>
+              <li>Masakari</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal-child">
+            <h3><span class="skills__num">B</span>Virtualization / VDI</h3>
+            <ul class="tag-list">
+              <li>Citrix</li>
+              <li>vSphere</li>
+              <li>Nutanix AHV</li>
+              <li>XenServer</li>
+              <li>Hyper-V</li>
+              <li>libvirt</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal-child">
+            <h3><span class="skills__num">C</span>Automation / IaC</h3>
+            <ul class="tag-list">
+              <li>OpenTofu</li>
+              <li>Ansible</li>
+              <li>Python</li>
+              <li>Bash</li>
+              <li>PowerShell</li>
+              <li>PowerCLI</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal-child">
+            <h3><span class="skills__num">D</span>HA / Monitoring</h3>
+            <ul class="tag-list">
+              <li>RabbitMQ</li>
+              <li>Pacemaker</li>
+              <li>Ceph</li>
+              <li>HAProxy</li>
+              <li>Prometheus</li>
+              <li>Zabbix</li>
+              <li>Loki</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section values reveal" id="values" aria-labelledby="values-title">
+      <div class="section__inner">
+        <header class="section__head">
+          <span class="section__index">04</span>
+          <div>
+            <p class="section__label">Values</p>
+            <h2 id="values-title" class="section__title">일하는 방식</h2>
+          </div>
+        </header>
+
+        <ul class="values__list">
+          <li class="value reveal-child">
+            <span class="value__num" aria-hidden="true">01</span>
+            <div class="value__body">
+              <h3>안정성과 효율의 균형</h3>
+              <p>
+                “인프라는 보이지 않는 곳에서 변함없이 든든해야 한다”는 믿음으로
+                안정성을 우선하되, 자동화로 운영 효율을 함께 높입니다.
+              </p>
+            </div>
+          </li>
+          <li class="value reveal-child">
+            <span class="value__num" aria-hidden="true">02</span>
+            <div class="value__body">
+              <h3>구조적 문제 해결</h3>
+              <p>
+                장애 앞에서 “왜?”를 멈추지 않습니다. 임시 조치보다 지표와 로그로
+                근본 원인을 찾고, 시스템으로 재발을 막습니다.
+              </p>
+            </div>
+          </li>
+          <li class="value reveal-child">
+            <span class="value__num" aria-hidden="true">03</span>
+            <div class="value__body">
+              <h3>함께 성장하는 협업</h3>
+              <p>
+                기술은 사람의 고충을 덜기 위해 존재한다고 믿습니다. 도구를 만들고
+                동료 피드백으로 다듬는 과정에서 성취감을 느낍니다.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section projects reveal" id="projects" aria-labelledby="projects-title">
+      <div class="section__inner">
+        <header class="section__head">
+          <span class="section__index">05</span>
+          <div>
+            <p class="section__label">Projects</p>
+            <h2 id="projects-title" class="section__title">대표 프로젝트</h2>
+          </div>
+        </header>
+
+        <div class="project-tabs" data-project-tabs>
+          <div class="project-tabs__list" role="tablist" aria-label="회사별 프로젝트">
+            <button
+              class="project-tabs__btn is-active"
+              type="button"
+              role="tab"
+              id="tab-okestro"
+              aria-selected="true"
+              aria-controls="panel-okestro"
+              data-tab="okestro"
+            >
+              <span class="project-tabs__name">Okestro</span>
+              <span class="project-tabs__meta">오케스트로 · 4 Projects</span>
+            </button>
+            <button
+              class="project-tabs__btn"
+              type="button"
+              role="tab"
+              id="tab-snsys"
+              aria-selected="false"
+              aria-controls="panel-snsys"
+              data-tab="snsys"
+              tabindex="-1"
+            >
+              <span class="project-tabs__name">Snsys</span>
+              <span class="project-tabs__meta">에스엔시스 · 5 Projects</span>
+            </button>
+          </div>
+
+          <div
+            class="project-tabs__panel is-active"
+            role="tabpanel"
+            id="panel-okestro"
+            aria-labelledby="tab-okestro"
+            data-panel="okestro"
+          >
+            <div class="projects__list">
+              <article class="project">
+                <span class="project__no" aria-hidden="true">01</span>
+                <div class="project__body">
+                  <h3 class="project__title">OpenStack 운영 TUI / Toolkit</h3>
+                  <p class="project__desc">
+                    Python Textual 기반 TUI로 플러그형 헬스체크, CLI·SSH·sops 연동,
+                    요약 로그·미리보기를 제공해 운영 점검을 표준화했습니다.
+                  </p>
+                </div>
+              </article>
+              <article class="project">
+                <span class="project__no" aria-hidden="true">02</span>
+                <div class="project__body">
+                  <h3 class="project__title">Post-Reboot Runbook 자동화</h3>
+                  <p class="project__desc">
+                    Pacemaker·Percona·Ceph 종속성을 분석하고, systemd·Ansible로
+                    클러스터 재부팅 이후 단계별 복구 시나리오를 자동화했습니다.
+                  </p>
+                </div>
+              </article>
+              <article class="project">
+                <span class="project__no" aria-hidden="true">03</span>
+                <div class="project__body">
+                  <h3 class="project__title">엔터프라이즈 2선 지원 · RCA</h3>
+                  <p class="project__desc">
+                    Nova/RabbitMQ, libvirt I/O, Horizon, Ceph 이슈를 로그·지표 기반으로
+                    분석하고, 재발 방지까지 이어지는 기술지원을 수행했습니다.
+                  </p>
+                </div>
+              </article>
+              <article class="project">
+                <span class="project__no" aria-hidden="true">04</span>
+                <div class="project__body">
+                  <h3 class="project__title">Cloud PoC 수행 및 IaC 표준화</h3>
+                  <p class="project__desc">
+                    OpenStack/vSphere 환경에서 VM·볼륨·네트워크·보안그룹·LB·QoS·성능
+                    검증 등 PoC 시나리오를 설계하고, OpenTofu·Ansible로
+                    precheck/dryrun/apply/validate 흐름의 반복 가능한 검증 구조를
+                    정리했습니다. 계획·증적·결과 문서화와 설치 가이드 작성까지 지원했습니다.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div
+            class="project-tabs__panel"
+            role="tabpanel"
+            id="panel-snsys"
+            aria-labelledby="tab-snsys"
+            data-panel="snsys"
+            hidden
+          >
+            <div class="projects__list">
+              <article class="project">
+                <span class="project__no" aria-hidden="true">01</span>
+                <div class="project__body">
+                  <h3 class="project__title">VDI 운영 자동화 도구</h3>
+                  <p class="project__desc">
+                    Windows Forms 기반 URL 접속·관리 프로그램을 개발하고,
+                    SSL 인증서·AD Group 권한 관리를 자동화해 운영 작업을 단순화했습니다.
+                  </p>
+                </div>
+              </article>
+              <article class="project">
+                <span class="project__no" aria-hidden="true">02</span>
+                <div class="project__body">
+                  <h3 class="project__title">LX인터내셔널 VDI 리뉴얼</h3>
+                  <p class="project__desc">
+                    NSIS 기반 Citrix Workspace 원클릭 설치 패키징과 자동 업데이트 차단
+                    환경을 구성하고, 서비스 오픈 초기 현장 기술 지원을 담당했습니다.
+                  </p>
+                </div>
+              </article>
+              <article class="project">
+                <span class="project__no" aria-hidden="true">03</span>
+                <div class="project__body">
+                  <h3 class="project__title">3사 분사 VDI 리뉴얼</h3>
+                  <p class="project__desc">
+                    고객사별 업무 특성에 맞춘 VDI 구축을 지원하고, 기존 Portal URL 유지를
+                    위한 URL 스위칭 구조를 설계·적용했으며 NAS 이관·방화벽 정책을
+                    함께 관리했습니다.
+                  </p>
+                </div>
+              </article>
+              <article class="project">
+                <span class="project__no" aria-hidden="true">04</span>
+                <div class="project__body">
+                  <h3 class="project__title">LX하우시스 VDI 리모델링</h3>
+                  <p class="project__desc">
+                    사내망/VPN 외 접근 차단 보안 아키텍처를 설계하고, Iometer·PassMark
+                    가용성 검증과 PowerShell 기반 OS 디스크 잔여 공간·V3 CPU 점유
+                    이슈를 일괄 조치했습니다.
+                  </p>
+                </div>
+              </article>
+              <article class="project">
+                <span class="project__no" aria-hidden="true">05</span>
+                <div class="project__body">
+                  <h3 class="project__title">운영 안정화 및 장애 대응</h3>
+                  <p class="project__desc">
+                    AD SID 변경, StoreFront 인증 중단, Cloud PC 메신저 팝업 등
+                    현장 장애를 대응하고, Daily Target 기반 AD Group 제어
+                    PowerShell 스케줄러를 구축했습니다.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact reveal" id="contact" aria-labelledby="contact-title">
+      <div class="section__inner contact__inner">
+        <p class="contact__kicker">Contact</p>
+        <h2 id="contact-title" class="contact__title">
+          함께 이야기<br />나눠요<span class="contact__dot">.</span>
+        </h2>
+        <p class="contact__text">
+          인프라 운영·자동화·기술지원 관련 이야기, 편하게 메일 주세요.
+        </p>
+        <a class="contact__email" href="mailto:junchel1995@gmail.com">
+          <span>junchel1995@gmail.com</span>
+          <svg class="contact__arrow" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+            <path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__name">JUNG JUNCHEOL</p>
+      <p class="site-footer__copy">&copy; <span id="year"></span> 정준철. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
