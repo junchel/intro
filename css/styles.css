@@ -425,11 +425,13 @@ p {
 }
 
 .hero__lead {
-  max-width: 31rem;
+  max-width: 28rem;
   color: var(--muted);
   font-size: 1.04rem;
-  line-height: 1.85;
+  line-height: 1.75;
   margin-bottom: 3rem;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   opacity: 0;
   animation: fade-up 0.9s var(--ease-expo) 0.75s forwards;
 }
@@ -750,10 +752,12 @@ p {
 
 .about__text {
   color: var(--muted);
-  margin-bottom: 1.3rem;
-  max-width: 36rem;
+  margin-bottom: 1.45rem;
+  max-width: 34rem;
   font-size: 1.03rem;
-  line-height: 1.9;
+  line-height: 1.8;
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 .about__text:last-child {
