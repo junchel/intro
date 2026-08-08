@@ -425,7 +425,7 @@ p {
 }
 
 .hero__lead {
-  max-width: 28rem;
+  max-width: none;
   color: var(--muted);
   font-size: 1.04rem;
   line-height: 1.75;
@@ -434,6 +434,17 @@ p {
   overflow-wrap: break-word;
   opacity: 0;
   animation: fade-up 0.9s var(--ease-expo) 0.75s forwards;
+}
+
+.hero__lead-line {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .hero__lead-line {
+    white-space: normal;
+  }
 }
 
 .hero__cta {
